@@ -1,0 +1,1 @@
+This repo represents the tools and automation built into the https://den.bot website. It's written in [Django](https://www.djangoproject.com/) which is a Python based web framework.
